@@ -1,6 +1,6 @@
 import { Hono } from "hono"
 import { db } from "../lib/db"
-import { notFound, badRequest } from "../lib/errors"
+import { badRequest, notFound } from "../lib/errors"
 
 const router = new Hono()
 
